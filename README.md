@@ -1,2 +1,0 @@
-# FrenchRapGame
-Quiz Rap Français
